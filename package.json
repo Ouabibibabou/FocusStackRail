@@ -1,0 +1,6 @@
+{
+  "name": "focus-stack-rail-tests",
+  "private": true,
+  "scripts": { "test": "node --test tests/rail.test.cjs" },
+  "devDependencies": { "avr8js": "0.21.0" }
+}
